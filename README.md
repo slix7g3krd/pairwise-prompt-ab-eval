@@ -15,7 +15,7 @@
 ## 目录
 
 - `ai/__init__.py`
-- `ai/abeval.py`：15 个待实现函数，当前全部抛出 `NotImplementedError`
+- `ai/abeval.py`：15 个函数已实现（六个修复点 + 流水线）
 - `tests/test_abeval.py`：15 个参数化用例
 - `conftest.py`：把仓库根目录加入 `sys.path`
 
@@ -25,4 +25,4 @@
 python -m pytest -q
 ```
 
-初始状态：15 个用例全部失败。
+当前状态：15 个用例全部通过。
